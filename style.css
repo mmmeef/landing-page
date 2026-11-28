@@ -90,7 +90,8 @@ button {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    width: 900px;
+    width: auto;
+    height: 110px;
     margin: 0 auto;
 }
 
