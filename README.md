@@ -1,2 +1,2 @@
 # landing-page
-I will be attempting to fully recreate a website from the image provided. 
+I will be attempting to recreate a website landing page from the image provided. 
