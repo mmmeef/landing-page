@@ -97,6 +97,10 @@ button {
     border-radius: 8px;
 }
 
+.signup {
+    height: 377px;
+}
+
 .bannertext {
     color: #f9faf8;
 }
