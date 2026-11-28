@@ -99,6 +99,9 @@ button {
 
 .signup {
     height: 377px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .bannertext {
