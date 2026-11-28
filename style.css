@@ -93,6 +93,7 @@ button {
     width: auto;
     height: 110px;
     margin: 0 auto;
+    gap: 125px;
 }
 
 .bannertext {
