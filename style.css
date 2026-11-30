@@ -140,6 +140,8 @@ button {
 
 .main .pics {
     order: 4;
+    width: 500px;
+    height: 212px;
 }
 
 .information .text {
