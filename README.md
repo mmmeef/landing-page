@@ -1,5 +1,4 @@
 # landing-page
 I will be attempting to recreate a website landing page from the image provided. 
 
-Post-project notes:
-This went much better than I initially though it would. Learning flexbox has been difficult at points and the exercises have taken some extra thinking through. However, being able to start from scratch and make everything myself helped make certain concepts finally click. I was able to figure most things out just from my existing knowledge base, but there were a good amount of things I needed to search for how to do. I think the organization of my index and style files could be a lot better. I think the .main section of the page could be aligned a bit better as well. I believe that I underused the flex-shrink, flex-grow and flex-basis properties, despite getting the page looking how I want with just the default values. The total width of the page compared to the example image confused me a bit, but I think I chose visually cohesive measurements despite the confusion. All in all, I am super proud with my progress and know I can continue to improve and make better layouts with more experience/knowledge. 
+Post-project notes: tbd
